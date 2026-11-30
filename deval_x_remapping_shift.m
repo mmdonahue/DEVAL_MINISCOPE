@@ -1785,7 +1785,7 @@ rewFrByCell{2} = allRewFr(pullInds,:)*60;
 pullInds = ~allRewField(:,1) & ~allRewField(:,2) & sum(allRewAct,2);
 rewFrByCell{3} = allRewFr(pullInds,:)*60;
 
-pullInds = sum(unstabRewFr,2) > 0;
+pullInds = sum(allUnstabRewAct,2) > 0;
 rewFrByCell{4} = unstabRewFr(pullInds,:)*60;
 
 tmpMean = cellfun(@mean, rewFrByCell, 'UniformOutput', false);
